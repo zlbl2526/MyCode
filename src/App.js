@@ -26,6 +26,7 @@ function App() {
       <Router>
         <div className="App">
           <Helmet>
+            // this is a comment
             {REACT_APP_GA4_MEASUREMENT_ID && [
               <script
                 key="gtag-js"
